@@ -91,7 +91,7 @@ Required Python libraries:
 ## Project Structure
 
 - `Steam_Game_Analysis.ipynb` – the notebook containing the full analysis.
-- `README.md` – project description and instructions.
+- `README.MD` – project description and instructions.
 - `.gitignore` – excludes local dataset files from version control.
 
 ## References
